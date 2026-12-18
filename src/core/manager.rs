@@ -245,9 +245,9 @@ fn core_args(config: &ClashConfig) -> Vec<String> {
         "-f".to_string(),
         config.core_config.config_path.clone(),
         if cfg!(windows) {
-            "-ext-ctl-pipe".to_string()
+            "--ext-ctl-pipe".to_string()
         } else {
-            "-ext-ctl-unix".to_string()
+            "--ext-ctl-unix".to_string()
         },
         config.core_config.core_ipc_path.clone(),
     ]
